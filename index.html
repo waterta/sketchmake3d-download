@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sketchmake3d — Free 3D CAD for Windows</title>
+<meta name="description" content="Sketchmake3d is free 3D CAD for Windows. Sketch a part in 2D, pull it into 3D, and export it for 3D printing or CNC.">
+<meta name="theme-color" content="#1c1d22">
+<!-- Private draft. Not published. Styled to match the Design assistant's mockup. -->
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<a class="skip" href="#download">Skip to download</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Sketchmake3d home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="8" fill="#13171b" stroke="#29c6e0" stroke-width="5"/><path d="M45 18H25c-7 0-10 4-10 9 0 6 4 8 11 9l10 1c6 1 8 3 8 6 0 4-3 6-9 6H17" fill="none" stroke="#29c6e0" stroke-width="5"/></svg>
+      <span>Sketchmake<b>3d</b></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#demos">Videos</a>
+      <a href="#features">Features</a>
+      <a href="#demos">Demos</a>
+      <a class="nav-dl" href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ============ 1. HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Free 3D CAD for Windows</p>
+        <h1 id="hero-title">Sketchmake3d.<br><span class="accent">Draw it. Pull it. Print it.</span></h1>
+        <p class="lede">From a 2D sketch to a solid 3D part, on your own Windows PC. Made for workshop brackets, 3D-print parts, CNC and garage jobs.</p>
+        <div class="btn-row">
+          <!-- Download repo name is TBD - placeholder. The repo must never be named SketchCAD3d. -->
+          <a class="btn btn-primary" id="download" href="https://github.com/waterta/sketchmake3d-download/releases/latest/download/Sketchmake.Setup.exe">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+            Download for Windows
+          </a>
+          <a class="btn btn-secondary" href="#demos">Watch the videos</a>
+        </div>
+        <p class="sysnote"><strong>Windows only.</strong> Free to download.</p>
+      </div>
+      <figure class="hero-shot">
+        <img src="assets/poster-machine-bracket.jpg" width="1280" height="720" alt="Sketchmake3d Part page showing a finished machine bracket with two holes">
+        <figcaption>The Part page: a machine bracket sketched in 2D and pulled into a solid.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 2. INTRO VIDEO ============ -->
+  <!-- LIVE LAUNCH (17 Dec 2026): the Machine bracket intro video is not on YouTube yet, so this whole
+       section is commented out. To re-enable it, remove this comment wrapper (and restore the inner
+       comment markers, shown here as /* */), then point the "Videos" nav link and the
+       "Watch the intro video" button back to #videos. The inner markers were changed to /* */ only
+       so they do not end this outer comment.
+  /* ============ 2. INTRO VIDEO ============ */
+  <section id="videos" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="kicker">Watch first</p>
+        <h2 id="intro-title">See a part made from start to finish</h2>
+        <p>Machine bracket: a rectangle, fillets, four holes, then extruded into a solid.</p>
+      </div>
+      <div class="intro-video">
+        /*
+          PLACEHOLDER: the Machine bracket demo is not on the public Sketchmake3d YouTube channel (checked 17 Dec 2026).
+          When it is uploaded, replace this whole <div class="video placeholder"> with:
+          <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Machine bracket demo" loading="lazy"
+                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        */
+        <div class="video placeholder" role="img" aria-label="Placeholder for the Machine bracket intro video">
+          <img src="assets/poster-machine-bracket.jpg" width="1280" height="720" alt="">
+          <span class="ph-play" aria-hidden="true"></span>
+          <span class="ph-label">PLACEHOLDER EMBED · Machine bracket · YouTube ID to be added</span>
+        </div>
+      </div>
+      <p class="intro-caption">About 1½ minutes. More demos are further down the page.</p>
+    </div>
+  </section>
+  -->
+
+  <!-- ============ 3. THREE-FEATURE STRIP ============ -->
+  <section id="features" class="alt" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">How it works</p>
+        <h2 id="features-title">Sketch. Part. Print or cut.</h2>
+      </div>
+      <ol class="features">
+        <li>
+          <div class="step"><span class="num">1</span><small>Sketch</small>
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="m13.5 6.5 4 4"/></svg></div>
+          <h3>Sketch it in 2D</h3>
+          <p>Lines, circles, rectangles and constraints on a grid. Dimensions drive the shape.</p>
+        </li>
+        <li>
+          <div class="step"><span class="num">2</span><small>Part</small>
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 7.5v9L12 21l9-4.5v-9L12 3z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></div>
+          <h3>Pull it into 3D</h3>
+          <p>Extrude, revolve, loft or sweep the sketch into a real solid body on the Part page.</p>
+        </li>
+        <li>
+          <div class="step"><span class="num">3</span><small>Print / CNC</small>
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg></div>
+          <h3>Export for printing or CNC</h3>
+          <p>Export STL or 3MF for a printer, STEP for other CAD, or SVG, DXF and PDF for cutting and drawings.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ 4. DEMO VIDEO GRID ============ -->
+  <section id="demos" aria-labelledby="demos-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Demo videos</p>
+        <h2 id="demos-title">See Sketchmake3d at work</h2>
+        <p>Short walk-throughs from the Windows app. Press play to watch them here.</p>
+      </div>
+
+      <div class="grid two">
+        <!-- Real YouTube video, confirmed on the Sketchmake3d channel -->
+        <article class="card">
+          <div class="video">
+            <iframe src="https://www.youtube-nocookie.com/embed/QhF0BwKgJOc" title="Make and mesh two gears in Sketchmake3d" loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <h3>Make and mesh two gears</h3>
+          <p>Draw two gears and see them mesh.</p>
+        </article>
+
+        <!-- Real YouTube video, confirmed on the Sketchmake3d channel -->
+        <article class="card">
+          <div class="video">
+            <iframe src="https://www.youtube-nocookie.com/embed/gNYMmhA_ONc" title="Trace a part from a photo in Sketchmake3d" loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <h3>Trace a part from a photo</h3>
+          <p>Trace over a photo of a real part to start a sketch.</p>
+        </article>
+
+        <!-- LIVE LAUNCH: placeholder card hidden until the video is on YouTube. Uncomment to restore.
+        /* PLACEHOLDER: Uno enclosure demo, not on the public YouTube channel */
+        <article class="card">
+          <div class="video placeholder" role="img" aria-label="Placeholder for the Uno enclosure demo video">
+            <img src="assets/poster-uno-enclosure.jpg" width="960" height="540" alt="" loading="lazy">
+            <span class="ph-play" aria-hidden="true"></span>
+            <span class="ph-label">PLACEHOLDER EMBED · Uno enclosure · YouTube ID to be added</span>
+          </div>
+          <h3>Uno enclosure</h3>
+          <p>A project box built up from sketches and solids.</p>
+        </article>
+        -->
+      </div>
+
+      <!-- LIVE LAUNCH: "Show all demos" is hidden because every demo inside it is still a placeholder.
+           Uncomment to restore (inner comment markers shown as /* */).
+      /* Rest of the demos, hidden until "Show all demos" is opened. No JavaScript needed. */
+      <details class="more">
+        <summary>
+          <span class="when-closed">Show all demos</span><span class="when-open">Show fewer demos</span>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <div class="grid">
+          /* PLACEHOLDER: Blend edges */
+          <article class="card">
+            <div class="video placeholder" role="img" aria-label="Placeholder for the Blend edges demo video">
+              <img src="assets/poster-blend-edges.jpg" width="960" height="540" alt="" loading="lazy">
+              <span class="ph-play" aria-hidden="true"></span>
+              <span class="ph-label">PLACEHOLDER EMBED · Blend edges · YouTube ID to be added</span>
+            </div>
+            <h3>Blend edges</h3>
+            <p>Round off edges on a solid.</p>
+          </article>
+
+          /* PLACEHOLDER: Extrude along a guide */
+          <article class="card">
+            <div class="video placeholder" role="img" aria-label="Placeholder for the Extrude along a guide demo video">
+              <img src="assets/poster-extrude-along-guide.jpg" width="960" height="540" alt="" loading="lazy">
+              <span class="ph-play" aria-hidden="true"></span>
+              <span class="ph-label">PLACEHOLDER EMBED · Extrude along a guide · YouTube ID to be added</span>
+            </div>
+            <h3>Extrude along a guide</h3>
+            <p>Sweep a profile along a guide path.</p>
+          </article>
+
+          /* PLACEHOLDER: Text on a curved face */
+          <article class="card">
+            <div class="video placeholder" role="img" aria-label="Placeholder for the Text on a curved face demo video">
+              <img src="assets/poster-text-on-curved-face.jpg" width="960" height="540" alt="" loading="lazy">
+              <span class="ph-play" aria-hidden="true"></span>
+              <span class="ph-label">PLACEHOLDER EMBED · Text on a curved face · YouTube ID to be added</span>
+            </div>
+            <h3>Text on a curved face</h3>
+            <p>Raise or engrave lettering, including text that wraps around a cylinder.</p>
+          </article>
+        </div>
+      </details>
+      -->
+
+      <p class="channel-link">All videos are on the <a href="https://www.youtube.com/@sketchmake3d" rel="noopener">Sketchmake3d YouTube channel</a>.</p>
+    </div>
+  </section>
+
+  <!-- ============ 5. SECOND DOWNLOAD CTA ============ -->
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Ready to make a part?</h2>
+      <p>Download Sketchmake3d and start sketching on your Windows PC.</p>
+      <div class="btn-row">
+        <!-- Download repo name is TBD - placeholder. The repo must never be named SketchCAD3d. -->
+        <a class="btn btn-primary" href="https://github.com/waterta/sketchmake3d-download/releases/latest/download/Sketchmake.Setup.exe">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
+          Download for Windows
+        </a>
+      </div>
+      <p class="sysnote"><strong>Windows only.</strong> Free to download.</p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ 6. FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="8" fill="#13171b" stroke="#29c6e0" stroke-width="5"/><path d="M45 18H25c-7 0-10 4-10 9 0 6 4 8 11 9l10 1c6 1 8 3 8 6 0 4-3 6-9 6H17" fill="none" stroke="#29c6e0" stroke-width="5"/></svg>
+      <span>Sketchmake<b>3d</b></span>
+    </a>
+    <div class="social">
+      <a href="https://www.facebook.com/profile.php?id=61594337366259" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.4V14h2.8v8h3.3z"/></svg>
+        Facebook
+      </a>
+      <a href="https://www.youtube.com/@sketchmake3d" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg>
+        YouTube
+      </a>
+    </div>
+    <p class="fineprint">&copy; 2026 Sketchmake3d. Windows only.</p>
+  </div>
+</footer>
+</body>
+</html>
