@@ -10,6 +10,14 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 
+<!-- PostHog web analytics (project 634792) -->
+<script>
+  !function(t,e){var o,n,p,r;e.__SV||(window.posthog&&window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+  posthog.init('phc_tSddH2Q2zzdCHRMbdSihnzSiBjdTs93ftpdd9tEWBXsi', {
+    api_host: 'https://us.i.posthog.com',
+    person_profiles: 'identified_only'
+  });
+</script>
 </head>
 <body>
 <a class="skip" href="#download">Skip to download</a>
@@ -113,7 +121,7 @@
         <p>Short walk-throughs from the Windows app. Press play to watch them here.</p>
       </div>
 
-      <div class="grid two">
+      <div class="grid">
         <!-- Real YouTube video, confirmed on the Sketchmake3d channel -->
         <article class="card">
           <div class="video">
@@ -134,6 +142,17 @@
           </div>
           <h3>Trace a part from a photo</h3>
           <p>Trace over a photo of a real part to start a sketch.</p>
+        </article>
+
+        <!-- Real YouTube video: Blend edges, published on the Sketchmake3d channel 18 Dec 2026 -->
+        <article class="card">
+          <div class="video">
+            <iframe src="https://www.youtube-nocookie.com/embed/JRsFuf0AM2M" title="Blend edges in Sketchmake3d" loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <h3>Blend edges</h3>
+          <p>Round off edges on a solid.</p>
         </article>
 
         <!-- LIVE LAUNCH: placeholder card hidden until the video is on YouTube. Uncomment to restore.
